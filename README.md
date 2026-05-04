@@ -84,11 +84,11 @@ This generates:
 - `route_summary.json`
 - `route_map.html`
 
-## How It Maps To Your Original Work
+## Original Work
 
 - `school-access` captures the habitation-to-school and tiered access logic.
 - `nearest-facility` captures the AWC, FPS, airport-nearby, and similar nearest-node tasks.
-- `kitchen-routes` captures the central-kitchen clustering and route balancing work.
+- `kitchen-routes` captures the central-kitchen clustering and route balancing work in MDM (Mid-day-meal) Distribution
 
 ## Public-Safety Rules
 
