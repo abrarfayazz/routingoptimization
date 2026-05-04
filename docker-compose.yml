@@ -1,0 +1,18 @@
+services:
+  ors:
+    image: ${ORS_IMAGE:-openrouteservice/openrouteservice:latest}
+    container_name: openrouteservice
+    ports:
+      - "8080:8082"
+    environment:
+      XMS: ${ORS_XMS:-1g}
+      XMX: ${ORS_XMX:-2g}
+      REBUILD_GRAPHS: ${BUILD_GRAPHS:-False}
+    volumes:
+      - ./ors-docker/config:/home/ors/config
+      - ./ors-docker/elevation_cache:/home/ors/elevation_cache
+      - ./ors-docker/files:/home/ors/files
+      - ./ors-docker/graphs:/home/ors/graphs
+      - ./ors-docker/logs:/home/ors/logs
+    restart: unless-stopped
+

@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "school-routing-optimization"
+version = "0.1.0"
+description = "Reusable GIS and ORS workflows for school access, facility assignment, and delivery routing."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "folium>=0.17.0",
+  "numpy>=1.26.0",
+  "pandas>=2.2.0",
+  "requests>=2.32.0",
+  "scikit-learn>=1.5.0",
+]
+
+[project.scripts]
+school-routing = "school_routing.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+

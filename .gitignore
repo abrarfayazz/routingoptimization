@@ -1,0 +1,19 @@
+.DS_Store
+._*
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+dist/
+build/
+*.egg-info/
+
+# Local outputs
+outputs/
+ors-docker/elevation_cache/
+ors-docker/graphs/
+ors-docker/logs/
+ors-docker/files/*.osm.pbf
+ors-docker/files/*.osm
+

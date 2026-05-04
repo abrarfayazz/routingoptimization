@@ -1,0 +1,8 @@
+mandal,name,longitude,latitude,demand_units,is_kitchen,trucks
+Chennur,Chennur Central Kitchen,79.0450,14.6150,0,True,2
+Chennur,School A,79.0520,14.6215,18,False,2
+Chennur,School B,79.0580,14.6290,22,False,2
+Chennur,School C,79.0390,14.6080,12,False,2
+Chennur,School D,79.0670,14.6365,15,False,2
+Chennur,School E,79.0315,14.6010,14,False,2
+
